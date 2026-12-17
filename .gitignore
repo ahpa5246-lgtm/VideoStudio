@@ -1,0 +1,15 @@
+# Local references, exports, and secrets
+refs/
+footage/
+renders/
+exports/
+node_modules/
+.venv/
+.env
+.env.*
+*.mov
+*.mp4
+*.wav
+*.m4a
+*.blend1
+.DS_Store
