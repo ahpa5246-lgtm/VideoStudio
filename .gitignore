@@ -1,5 +1,7 @@
 # Local references, exports, and secrets
 refs/
+ref-frames/
+local-media/
 footage/
 renders/
 exports/
